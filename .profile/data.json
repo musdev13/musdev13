@@ -1,8 +1,8 @@
 {
- "key": "14ffaf01",
+ "key": "2100a0e4",
  "stars": 0,
- "contributions": 758,
- "repos": 32,
+ "contributions": 762,
+ "repos": 33,
  "followers": 4,
  "languages": [
   [
@@ -11,7 +11,7 @@
   ],
   [
    "Rust",
-   750766
+   760882
   ],
   [
    "Python",
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 1,
+    "c": 5,
     "day": 6,
     "today": true
    },
@@ -166,6 +166,15 @@
   }
  ],
  "all": [
+  {
+   "name": "driftwm-spawnat",
+   "url": "https://github.com/musdev13/driftwm-spawnat",
+   "text": "utility for spawning application windows with specific position and scale",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
   {
    "name": "UInfB",
    "url": "https://github.com/musdev13/UInfB",
