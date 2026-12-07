@@ -1,7 +1,7 @@
 {
- "key": "c600b383",
+ "key": "22d059c3",
  "stars": 0,
- "contributions": 763,
+ "contributions": 753,
  "repos": 33,
  "followers": 4,
  "languages": [
@@ -111,11 +111,15 @@
   ],
   [
    {
-    "c": 6,
+    "c": 7,
     "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
     "today": true
    },
-   null,
    null,
    null,
    null,
