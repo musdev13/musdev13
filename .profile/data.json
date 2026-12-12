@@ -1,7 +1,7 @@
 {
- "key": "fcbe857e",
- "stars": 0,
- "contributions": 757,
+ "key": "9f0e6ef6",
+ "stars": 1,
+ "contributions": 759,
  "repos": 33,
  "followers": 6,
  "languages": [
@@ -141,14 +141,14 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 12,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 18
  },
  "pins": [
@@ -157,7 +157,7 @@
    "url": "https://github.com/musdev13/rml",
    "text": "Rust Minecraft Launcher",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "Rust",
    "topics": []
   },
@@ -190,6 +190,15 @@
   }
  ],
  "all": [
+  {
+   "name": "rml",
+   "url": "https://github.com/musdev13/rml",
+   "text": "Rust Minecraft Launcher",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
+   "topics": []
+  },
   {
    "name": "driftwm-spawnat",
    "url": "https://github.com/musdev13/driftwm-spawnat",
@@ -392,15 +401,6 @@
    "name": "rmlib",
    "url": "https://github.com/musdev13/rmlib",
    "text": "rml library",
-   "fork": false,
-   "stars": 0,
-   "language": "Rust",
-   "topics": []
-  },
-  {
-   "name": "rml",
-   "url": "https://github.com/musdev13/rml",
-   "text": "Rust Minecraft Launcher",
    "fork": false,
    "stars": 0,
    "language": "Rust",
