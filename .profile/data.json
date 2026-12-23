@@ -1,8 +1,8 @@
 {
- "key": "5aeb6124",
+ "key": "3c20a0c9",
  "stars": 4,
- "contributions": 890,
- "repos": 36,
+ "contributions": 892,
+ "repos": 37,
  "followers": 6,
  "languages": [
   [
@@ -15,7 +15,7 @@
   ],
   [
    "Python",
-   263334
+   276485
   ],
   [
    "Go",
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 14,
+    "c": 16,
     "day": 23,
     "today": true
    },
@@ -204,6 +204,15 @@
    "fork": false,
    "stars": 1,
    "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "morelyapi",
+   "url": "https://github.com/musdev13/morelyapi",
+   "text": "More ely.by api end-points and skills for agents ( by Claude )",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
    "topics": []
   },
   {
