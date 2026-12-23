@@ -1,8 +1,8 @@
 {
- "key": "2ac2a24c",
+ "key": "35b7972",
  "stars": 2,
- "contributions": 876,
- "repos": 35,
+ "contributions": 890,
+ "repos": 36,
  "followers": 6,
  "languages": [
   [
@@ -123,16 +123,20 @@
    {
     "c": 89,
     "day": 22,
+    "today": false
+   },
+   {
+    "c": 14,
+    "day": 23,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 5,
+  "current": 6,
   "longest": 18
  },
  "pins": [
@@ -143,7 +147,12 @@
    "fork": false,
    "stars": 2,
    "language": "Rust",
-   "topics": []
+   "topics": [
+    "cli",
+    "launcher",
+    "minecraft",
+    "rml"
+   ]
   },
   {
    "name": "rmlib",
@@ -181,6 +190,20 @@
    "fork": false,
    "stars": 2,
    "language": "Rust",
+   "topics": [
+    "cli",
+    "launcher",
+    "minecraft",
+    "rml"
+   ]
+  },
+  {
+   "name": "rml-landing",
+   "url": "https://github.com/musdev13/rml-landing",
+   "text": "Сайт RML (Rust Minecraft Launcher) на русском и английском: загрузка для Windows и Linux, первый запуск и примеры команд.",
+   "fork": true,
+   "stars": 0,
+   "language": "CSS",
    "topics": []
   },
   {
