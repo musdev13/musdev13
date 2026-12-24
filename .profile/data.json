@@ -1,17 +1,17 @@
 {
- "key": "6536de1d",
+ "key": "e7e7a238",
  "stars": 4,
- "contributions": 906,
+ "contributions": 1006,
  "repos": 37,
  "followers": 6,
  "languages": [
   [
-   "TypeScript",
-   1196014
+   "Rust",
+   2593371
   ],
   [
-   "Rust",
-   1042138
+   "TypeScript",
+   1196014
   ],
   [
    "Python",
@@ -121,17 +121,17 @@
     "today": false
    },
    {
-    "c": 90,
+    "c": 92,
     "day": 22,
     "today": false
    },
    {
-    "c": 24,
+    "c": 41,
     "day": 23,
     "today": false
    },
    {
-    "c": 5,
+    "c": 86,
     "day": 24,
     "today": true
    },
