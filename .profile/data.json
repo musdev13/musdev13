@@ -1,13 +1,13 @@
 {
- "key": "b4369140",
+ "key": "d43c583d",
  "stars": 4,
- "contributions": 1493,
- "repos": 37,
+ "contributions": 1495,
+ "repos": 38,
  "followers": 6,
  "languages": [
   [
    "Rust",
-   7013821
+   7243282
   ],
   [
    "TypeScript",
@@ -138,13 +138,17 @@
    {
     "c": 0,
     "day": 1,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 2,
+    "day": 2,
+    "today": true
+   }
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 18
  },
  "pins": [
@@ -211,6 +215,15 @@
    "text": "rml library",
    "fork": false,
    "stars": 1,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "YourOwn",
+   "url": "https://github.com/musdev13/YourOwn",
+   "text": "PC simulator with assembly and lua-like language",
+   "fork": false,
+   "stars": 0,
    "language": "Rust",
    "topics": []
   },
